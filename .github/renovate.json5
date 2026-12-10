@@ -14,8 +14,9 @@
       depNameTemplate: "XHGui",
       fileMatch: ["^Containerfile$"],
       matchStrings: ["ARG XHGUI_VERSION=(?<currentValue>.*?)\\n"],
-      datasourceTemplate: "github-releases",
+      datasourceTemplate: "docker",
       packageNameTemplate: "perftools/xhgui",
+      registryUrlTemplate: "https://ghcr.io",
     },
     {
       depNameTemplate: "XHProf PHP",
