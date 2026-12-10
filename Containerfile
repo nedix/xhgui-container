@@ -1,7 +1,7 @@
 ARG PHP_VERSION=8.6
 ARG XHGUI_VERSION=0.25.1
 
-FROM xhgui/xhgui:${XHGUI_VERSION} AS xhgui
+FROM ghcr.io/perftools/xhgui:${XHGUI_VERSION} AS xhgui
 
 FROM php:${PHP_VERSION}
 
